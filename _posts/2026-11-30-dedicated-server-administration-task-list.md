@@ -12,7 +12,7 @@ Server administration is the ongoing operation of a system: access control, conf
 
 ## Myth: dedicated means somebody else operates everything
 
-Dedicated refers primarily to the allocation of physical hardware. It may be paired with managed services, but the exact scope is contractual and technical. A provider may operate power, network and replacement hardware while your team owns the OS and application. Another arrangement may include selected OS work but exclude database tuning and application releases. The dangerous version of this myth is not ignorance; it is two competent teams each assuming the other has the alert.
+Dedicated refers primarily to the allocation of physical hardware. It may be paired with managed services, but the exact scope is contractual and technical. A provider may operate power, network and replacement hardware while your team owns the OS and application. Another arrangement may include selected OS work but exclude database tuning and application releases. The dangerous version of this myth is not ignorance; it is two competent teams each assuming the other has the alert. Choosing the hardware is a separate decision, covered in our guide to [comparing dedicated server plans](/insights/dedicated-server-plans-guide/); this article is about who operates the machine once it is running.
 
 ### Use a responsibility matrix
 
@@ -28,7 +28,7 @@ Critical warning: do not grant shared root credentials because a responsibility 
 
 ## What a real administration scope should say
 
-For every recurring task, state trigger, owner, maintenance window, evidence and failure path. Patching needs a supported version policy, backup check, reboot decision, validation and rollback approach. Monitoring needs a list of customer-visible symptoms, thresholds chosen for action rather than decoration, and contacts who can respond. Backups need retention, encryption where appropriate, separate storage assumptions and restore tests. An alert that nobody owns is merely a faster way to learn about an outage.
+For every recurring task, state trigger, owner, maintenance window, evidence and failure path. Patching needs a supported version policy, backup check, reboot decision, validation and rollback approach. Monitoring needs a list of customer-visible symptoms, thresholds chosen for action rather than decoration, and contacts who can respond. Backups need retention, encryption where appropriate, separate storage assumptions and restore tests. An alert that nobody owns is merely a faster way to learn about an outage. Capacity deserves the same discipline: if the server hosts virtual machines, see [why a Proxmox host on a rented server is not infinite](/insights/proxmox-rented-server-host-resources/) for the resource limits worth monitoring.
 
 1. Inventory services, ports, data classes, dependencies and named owners.
 2. Define update cadence and emergency-change authority.
@@ -43,7 +43,7 @@ Consider three conditional cases. A small product team may delegate hardware wor
 
 Monitoring detects selected conditions; it does not repair every condition. A backup preserves a copy; it does not prove recovery under the required time and dependencies. CISA’s operational guidance consistently points toward asset awareness, access discipline and incident readiness rather than a single protective switch. Treat each control as a question: what failure does it help reveal or limit, and who acts when it does? The answer may be a provider, your team, or both, but it must be written down.
 
-For a current starting point on relevant infrastructure choices, review the service page at [dedicated server options in the Netherlands](https://deltahost.com/dedicated/dedicated-nl.html) and then confirm the management boundary with the actual service terms. The useful procurement conversation is about tasks, hand-offs and evidence—not about a generic promise of ‘full support’.
+For a current starting point on relevant infrastructure choices, review the service page at [dedicated server options in the Netherlands](https://deltahost.com/dedicated/dedicated-nl.html) and then confirm the management boundary with the actual service terms. The useful procurement conversation is about tasks, hand-offs and evidence—not about a generic promise of ‘full support’. If you are still deciding whether a rented server is the right step at all, start with [why businesses outgrow standard hosting](/insights/server-rental-business-hosting/).
 
 Administration is a system of accountable actions; a server plan is only the place where those actions happen.
 
