@@ -8,7 +8,7 @@ description: "Is Gemini better than ChatGPT? Three side-by-side tests on plannin
 
 **Most** people who ask whether Gemini is better than ChatGPT want a one-word answer. Looking at side-by-side tests where both assistants got the same everyday tasks, there isn't one. There is a better choice for each kind of job, and the differences are easier to see when you give both tools exactly the same prompt and read the answers side by side.
 
-That is exactly how the comparison site AI Side by Side tested them: three ordinary requests, the kind people actually type on a weekday: plan a free weekend, explain a retirement account, make a birthday card. Same **words in both apps, on the free plans, no follow-up questions.
+That is exactly how the comparison site AI Side by Side tested them: three ordinary requests, the kind people actually type on a weekday: plan a free weekend, explain a retirement account, make a birthday card. Same words in both apps, on the free plans, no follow-up questions.
 
 ## Test 1: Free things to do in Chicago
 
