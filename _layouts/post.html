@@ -41,6 +41,12 @@ layout: default
               <span class="meta-label">Read time</span>
               <span>{{ read_time }} min</span>
             </div>
+            {% if page.author %}
+            <div class="meta-cluster">
+              <span class="meta-label">Author</span>
+              <span>{{ page.author }}</span>
+            </div>
+            {% endif %}
           </div>
         </header>
 
