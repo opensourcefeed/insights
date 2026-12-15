@@ -127,13 +127,13 @@ Winston AI is an AI content detector with an API that suits publishers and agenc
 
 **Pricing:** Paid plans
 
-### 7. Phrasly AI Detector (no-code draft checks)
+### 7. Phrasly (AI Detector and AI detection API)
 
-Phrasly, an AI writing and detection platform, offers a free AI detector that suits marketers who want a quick, no-code way to check a single draft before sending it to an API pipeline. Editors can paste text into the Phrasly AI Detector to [screen submissions for AI-generated text](https://phrasly.ai/ai-detector) without writing code. After the first few checks, Phrasly asks for a free account, with no credit card required.
+Phrasly, an AI writing and detection platform, offers a free AI detector that suits marketers who want a quick, no-code way to check a single draft. Editors can paste text into the Phrasly AI Detector without writing code, and after the first few checks, Phrasly asks for a free account, with no credit card required. Teams that want to screen submissions for AI-generated text inside a CMS or submission pipeline can review [Phrasly's AI detection API](https://business.phrasly.ai/ai-detection-api) details.
 
-**Best for:** Spot checks on individual guest posts or freelance drafts.
+**Best for:** Spot checks on individual guest posts, with an API option for pipeline screening.
 
-**Limitation:** The browser tool checks one draft at a time. For batch use, Phrasly sells a separate paid API, with a 50-word minimum per request, per its docs. Phrasly also sells an AI humanizer, so treat its accuracy claims as vendor-reported and test it on your own samples first.
+**Limitation:** The free tool checks one draft at a time in the browser. The API handles batch use, with a 50-word minimum per request, per its docs. Phrasly also sells an AI humanizer, so treat its accuracy claims as vendor-reported and test it on your own samples first.
 
 **Pricing:** Free plan available. API pricing starts at $0.02 per 1,000 words on Phrasly's API page.
 
