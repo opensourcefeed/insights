@@ -121,4 +121,4 @@ For teams looking to review their current AI expenses or experiment with additio
 
 The campaign runs through December 31, 2026 (UTC).
 
-**[Explore the CometAPI Christmas Campaign.](https://www.cometapi.com/campaigns/christmas/?utm_source=opensourcefeed&utm_medium=distribution&utm_campaign=lucky&utm_content=christmas){:rel="sponsored nofollow noopener"}**
+**[Explore the CometAPI Christmas Campaign.](https://www.cometapi.com/campaigns/christmas/?utm_source=opensourcefeed&utm_medium=distribution&utm_campaign=lucky&utm_content=christmas)**
