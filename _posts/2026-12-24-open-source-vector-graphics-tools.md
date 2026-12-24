@@ -28,7 +28,7 @@ is the easier choice.
 
 ## Inkscape: the full desktop program
 
-[Inkscape](https://inkscape.org/) is the best-known open-source vector editor. Most Linux
+[Inkscape](/software/inkscape/) is the best-known open-source vector editor. Most Linux
 distributions have a package for it. It saves SVG as its normal file
 format, so other programs can open your files.
 
